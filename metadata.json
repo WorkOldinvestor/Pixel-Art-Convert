@@ -1,0 +1,5 @@
+{
+  "name": "Pixel Art Generator",
+  "description": "Upload an image, choose a pixel size and a classic color palette, and transform your picture into pixel art. You can download the final image and a CSV file detailing the pixel data.",
+  "requestFramePermissions": []
+}
